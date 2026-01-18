@@ -1,0 +1,143 @@
+:root {
+  /* PALET WARNA MERAH TUA */
+  --primary-color: #f8d7ea;
+  --primary-dark: #f8d7da;
+  --sidebar-bg: #ffffff;
+  --sidebar-hover: #fce8e8;
+  --text-dark: #333;
+  --header-height: 57px;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6f9;
+}
+
+/* --- SIDEBAR CUSTOMIZATION --- */
+.main-sidebar {
+  background-color: var(--sidebar-bg) !important;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.brand-link {
+  background-color: var(--primary-color) !important; /* Header Sidebar Merah */
+  border-bottom: none !important;
+  padding: 10px;
+}
+
+.brand-text {
+  color: white !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px;
+}
+
+.user-panel {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px !important;
+}
+
+.user-panel .info p {
+  color: var(--primary-color) !important;
+  font-weight: 600;
+}
+
+/* Menu Items */
+.nav-sidebar > .nav-item > .nav-link.active {
+  background-color: var(--primary-color) !important;
+  color: #fff !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.nav-sidebar > .nav-item > .nav-link {
+  color: #555 !important;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.nav-sidebar > .nav-item > .nav-link:hover {
+  background-color: var(--sidebar-hover) !important;
+  color: var(--primary-color) !important;
+}
+
+.nav-sidebar > .nav-item > .nav-link i {
+  color: inherit;
+  margin-right: 10px;
+}
+
+/* Submenu Treeview */
+.nav-treeview > .nav-item > .nav-link {
+  color: #666 !important;
+  font-size: 0.9rem;
+}
+.nav-treeview > .nav-item > .nav-link:hover,
+.nav-treeview > .nav-item > .nav-link.active {
+  color: var(--primary-color) !important;
+  background-color: #fff0f0 !important;
+}
+
+/* --- LOGO FONT ICON --- */
+.brand-logo-icon {
+  width: 35px;
+  height: 35px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  margin-right: 10px;
+  float: left;
+}
+
+/* --- NAVBAR --- */
+.main-header {
+  background-color: white !important;
+  border-bottom: 1px solid #eee;
+  height: var(--header-height);
+}
+
+.nav-link {
+  color: #555 !important;
+}
+
+.nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+/* User Profile Icon in Navbar */
+.navbar-user-icon {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  margin-right: 8px;
+}
+
+/* Search Bar Sidebar */
+.form-control-sidebar {
+  border: 1px solid #ddd;
+  border-radius: 20px;
+}
+.btn-sidebar {
+  background: var(--primary-color);
+  color: white;
+  border-radius: 20px;
+  margin-left: -40px;
+  z-index: 5;
+}
+
+/* Content Wrapper Adjustments */
+.content-wrapper {
+  background-color: #f8d7da; /* Match Login bg hint */
+  background-image: linear-gradient(
+    to right,
+    #f8d7da,
+    #fff
+  ); /* Subtle gradient */
+  min-height: calc(100vh - var(--header-height));
+}
+
+/* Content Header */
+.content-header {
+  background: transparent;
+  padding-bottom: 0;
+}
